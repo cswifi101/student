@@ -1,7 +1,6 @@
-
 function doGet() {
-  return HtmlService.createHtmlOutputFromFile('index')
-    .setTitle('ระบบเยี่ยมบ้านนักศึกษา สกร.')
-    .addMetaTag('viewport', 'width=device-width, initial-scale=1');
+  return HtmlService.createTemplateFromFile('Index')
+    .evaluate()
+    .setTitle('ระบบเยี่ยมบ้านนักศึกษา')
+    .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
 }
-
